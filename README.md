@@ -92,7 +92,7 @@ To get started with the bot, follow these steps:
 ## 🧑‍💻 Usage
 
 1. **Configuration**:  
-   Edit the `config.json` file to include your **Netflix account credentials**, **Discord bot token**, and **Telegram chat ID** for notifications.
+   Edit the `arguments.txt` file to include your **Netflix account credentials**, **Discord bot token**, and **Telegram chat ID** for notifications.
    
 2. **Start the bot**:  
    Launch the bot from the command line or use the GUI interface to start the automation.
