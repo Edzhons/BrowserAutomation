@@ -1,0 +1,17 @@
+email="EMAIL_HERE"
+password="PASSWORD_HERE"
+click_frequency=10  # seconds between "get new tasks" button clicks
+discord_check_frequency=5   # seconds to check for new Discord messages
+fast_click_duration=30  # seconds to enable fast click mode after a new Discord message
+max_runtime_hours=8 # max hours to run the bot
+telegram_token="TELEGRAM_TOKEN_HERE"
+telegram_chat_id="TELEGRAM_CHAT_ID_HERE"
+start_time = "05:00"
+end_time = "06:00"
+timezone = "America/Los_Angeles"
+
+
+# start_time = "6:00"
+# end_time = "13:00"
+# timezone = "America/Los_Angeles"
+# All of these are configurable, while keeping this exact syntax
